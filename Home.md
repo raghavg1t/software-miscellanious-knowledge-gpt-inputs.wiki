@@ -1,6 +1,6 @@
 Welcome to the software-miscellanious-knowledge-gpt-inputs wiki!
 
-can there be two languages in one single programme at a time / llm in machine learning context / web3 / MERN Stack
+can there be two languages in one single programme at a time / llm in machine learning context / web3 / MERN Stack / type script
 
 ChatGPT
 Yes, it's possible to use multiple programming languages within a single program, depending on the context and the technologies you're using. This practice is often referred to as "polyglot programming" or "multi-language programming." While it's not extremely common, there are scenarios where it can be useful and necessary. Here are a few examples:
@@ -79,3 +79,26 @@ Scalability: The MEAN stack is designed to be scalable, making it suitable for b
 
 While the MEAN stack is a popular choice for web development, it's important to note that there are other stacks and technologies available, and the choice of stack should depend on the specific requirements and goals of your project.
 
+type script
+ChatGPT
+TypeScript is a programming language developed and maintained by Microsoft. It is often referred to as a "strict syntactical superset" of JavaScript, which means that it builds upon JavaScript by adding static typing and other features while still being fully compatible with existing JavaScript code.
+
+Here are some key features and characteristics of TypeScript:
+
+Static Typing: One of the central features of TypeScript is its static typing system. It allows developers to explicitly define data types for variables, function parameters, and return values. This helps catch type-related errors during development and provides better tooling support for code editors.
+
+Object-Oriented: TypeScript is an object-oriented language that supports features like classes, interfaces, inheritance, and encapsulation. This makes it well-suited for building large-scale and maintainable applications.
+
+Optional Type Annotations: While TypeScript encourages the use of static typing, it also provides the flexibility to omit type annotations. The type inference system can often deduce types automatically.
+
+ECMAScript Compatibility: TypeScript follows the ECMAScript standard closely. This means that it supports modern JavaScript features and can compile down to various ECMAScript versions, making it suitable for both modern and older web browsers.
+
+Tooling: TypeScript comes with excellent tooling support, including code editors like Visual Studio Code, which offers features like intelligent code completion, refactoring tools, and error checking.
+
+Strong Ecosystem: TypeScript has a robust ecosystem of libraries and frameworks that are either built with TypeScript or provide TypeScript typings. This includes popular libraries like React, Angular, and Vue.js.
+
+Compilation: TypeScript code is transpiled (converted) into standard JavaScript code for execution in web browsers or Node.js environments. The transpilation process ensures that TypeScript code is compatible with all JavaScript runtimes.
+
+Community and Adoption: TypeScript has gained widespread adoption and is used by many large organizations and projects. Its popularity has been driven by its type safety, developer productivity, and strong community support.
+
+TypeScript is particularly valuable for larger codebases and collaborative projects where type checking can help prevent common programming errors and improve code maintainability. It allows developers to catch errors early in the development process, which can lead to more reliable and robust applications
